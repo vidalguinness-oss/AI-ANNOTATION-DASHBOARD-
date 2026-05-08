@@ -1,0 +1,10 @@
+#Add production server
+gunicorn
+flask-socketio
+eventlet
+
+#Start command
+gunicorn app:app
+
+#Render gives
+https://annotation-api.onrender.com
