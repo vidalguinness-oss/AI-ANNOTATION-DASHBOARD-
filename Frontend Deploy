@@ -1,0 +1,5 @@
+#Env
+REACT_APP_SOCKET_URL=https://annotation-api.onrender.com
+
+#Live Result
+https://annotation-dashboard.vercel.app
